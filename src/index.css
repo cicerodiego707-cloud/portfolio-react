@@ -109,3 +109,22 @@ code {
   padding: 4px 8px;
   background: var(--code-bg);
 }
+h1 {
+  color: white;
+  margin-bottom: 10px;
+}
+
+header p {
+  margin-bottom: 40px;
+}
+h2 {
+  color: orange;
+  margin-bottom: 30px;
+}
+section {
+  padding: 40px;
+}
+
+section div {
+  margin-bottom: 25px;
+}
