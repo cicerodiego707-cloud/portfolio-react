@@ -128,3 +128,31 @@ section {
 section div {
   margin-bottom: 25px;
 }
+section {
+  padding: 60px 20px;
+}
+
+h2 {
+  margin-bottom: 40px;
+  font-size: 28px;
+}
+
+h3 {
+  margin-top: 30px;
+  margin-bottom: 10px;
+}
+
+p {
+  margin-bottom: 20px;
+}
+section div {
+  background-color: #111a2e;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+}
+
+section div:hover {
+  transform: scale(1.03);
+}
